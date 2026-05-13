@@ -6,13 +6,14 @@ import Pagination from "../components/Pagination";
 
 function Home() {
   return (
-    <div className="min-h-screen bg-[#f5f7fb]">
+    <div className="min-h-screen bg-slate-50 font-sans text-slate-900 selection:bg-blue-200 selection:text-blue-900">
       <Navbar />
-
-      <main className="max-w-7xl mx-auto px-4 py-8">
+      <main className="mx-auto max-w-7xl px-4 pb-20 pt-6 sm:px-6 lg:px-8">
         <Hero />
         <Filters />
-        <CompanyGrid />
+        <div className="mt-12">
+          <CompanyGrid />
+        </div>
         <Pagination />
       </main>
     </div>
